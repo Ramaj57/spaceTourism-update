@@ -1,0 +1,21 @@
+<div class="technology-flex">
+  <h2 class="nav-title"><span>03</span> SPACE LAUNCH 101</h2>
+  <nav>
+    <a
+      [routerLink]="['/technology', 'Launch vehicle']"
+      routerLinkActive="selected"
+      >1</a
+    >
+    <a [routerLink]="['/technology', 'Spaceport']" routerLinkActive="selected"
+      >2</a
+    >
+    <a
+      [routerLink]="['/technology', 'Space capsule']"
+      routerLinkActive="selected"
+      >3</a
+    >
+  </nav>
+  <div class="seperator">
+    <router-outlet />
+  </div>
+</div>
